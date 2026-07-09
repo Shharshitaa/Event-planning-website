@@ -293,110 +293,92 @@ ul{
     line-height:26px;
 
 }
+
 /* Featured Vendors */
 
 .vendors{
-
     padding:80px 70px;
-    text-align:center;
-
+    background:#FFF8F5;
 }
 
-.vendors h2{
+.vendor-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
 
+.vendor-heading h2{
     font-size:42px;
     color:#B76E79;
     margin-bottom:15px;
-
+    font-family:'Playfair Display', serif;
 }
 
 .vendor-text{
-
-    color:#666;
-    margin-bottom:45px;
     font-size:18px;
-
+    color:#666;
 }
 
 .vendor-container{
-
     display:flex;
     justify-content:center;
-    gap:30px;
+    align-items:center;
     flex-wrap:wrap;
-
+    gap:30px;
 }
 
 .vendor-card{
-
     width:320px;
-    background:white;
+    background:#fff;
     border-radius:15px;
     overflow:hidden;
-
     box-shadow:0 5px 15px rgba(0,0,0,0.1);
-
     transition:0.3s;
-
 }
 
 .vendor-card:hover{
-
     transform:translateY(-8px);
-
 }
 
 .vendor-card img{
-
     width:100%;
     height:220px;
     object-fit:cover;
-
 }
 
 .vendor-info{
-
     padding:20px;
-
 }
 
 .vendor-info h3{
-
     color:#B76E79;
-    margin-bottom:15px;
-
+    margin-bottom:12px;
+    font-size:30px;
 }
 
 .vendor-info p{
-
     margin:8px 0;
     color:#555;
-
+    font-size:16px;
 }
 
 .price{
-
-    font-weight:bold;
     color:#B76E79;
+    font-weight:bold;
     margin:15px 0;
-
 }
 
 .vendor-info button{
-
     width:100%;
     padding:12px;
     background:#B76E79;
     color:white;
     border:none;
-    border-radius:6px;
-    cursor:pointer;
+    border-radius:8px;
     font-size:16px;
-
+    cursor:pointer;
+    transition:0.3s;
 }
 
 .vendor-info button:hover{
-
     background:#a85b66;
-
 }
