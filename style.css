@@ -19,16 +19,13 @@ h1,h2,h3{
 }
 
 a{
-
     text-decoration:none;
     color:inherit;
-
 }
 
 ul{
 
     list-style:none;
-
 }
 /* Navbar */
 
@@ -39,37 +36,30 @@ ul{
     align-items:center;
 
     padding:20px 70px;
-
     background:white;
-
 }
 
 .logo{
-
     font-size:30px;
     font-weight:bold;
     color:#B76E79;
-
 }
 
 .nav-links{
 
     display:flex;
     gap:30px;
-
 }
 
 .nav-links a{
 
     font-size:18px;
     transition:0.3s;
-
 }
 
 .nav-links a:hover{
 
     color:#B76E79;
-
 }
 
 .login-btn{
@@ -85,16 +75,14 @@ ul{
     border-radius:6px;
 
     cursor:pointer;
-
 }
 
 .login-btn:hover{
 
     background:#a85b66;
-
 }
-/* Hero Section */
 
+/* Hero Section */
 .hero{
 
     display:flex;
@@ -102,13 +90,11 @@ ul{
     align-items:center;
 
     padding:60px 70px;
-
 }
 
 .hero-text{
 
     width:45%;
-
 }
 
 .hero-text h1{
@@ -116,7 +102,6 @@ ul{
     font-size:55px;
     color:#B76E79;
     margin-bottom:20px;
-
 }
 
 .hero-text p{
@@ -125,14 +110,12 @@ ul{
     line-height:30px;
     color:#555;
     margin-bottom:30px;
-
 }
 
 .hero-buttons{
 
     display:flex;
     gap:20px;
-
 }
 
 .explore-btn{
@@ -144,7 +127,6 @@ ul{
     border-radius:6px;
     cursor:pointer;
     font-size:16px;
-
 }
 
 .contact-btn{
@@ -156,26 +138,22 @@ ul{
     border-radius:6px;
     cursor:pointer;
     font-size:16px;
-
 }
 
 .explore-btn:hover{
 
     background:#9e5c66;
-
 }
 
 .contact-btn:hover{
 
     background:#B76E79;
     color:white;
-
 }
 
 .hero-image{
 
     width:45%;
-
 }
 
 .hero-image img{
@@ -185,8 +163,8 @@ ul{
     box-shadow:0px 10px 25px rgba(0,0,0,0.2);
 
 }
-/* Achievement Section */
 
+/* Achievement Section */
 .achievement{
 
     display:flex;
@@ -196,35 +174,30 @@ ul{
     padding:50px;
 
     background:white;
-
 }
 
 .box{
 
     text-align:center;
-
 }
 
 .box h2{
 
     color:#B76E79;
     font-size:40px;
-
 }
 
 .box p{
 
     margin-top:10px;
     color:#666;
-
 }
-/* Services */
 
+/* Services */
 .services{
 
     padding:80px 70px;
     text-align:center;
-
 }
 
 .services h2{
@@ -232,7 +205,6 @@ ul{
     font-size:42px;
     color:#B76E79;
     margin-bottom:15px;
-
 }
 
 .service-text{
@@ -240,7 +212,6 @@ ul{
     color:#666;
     margin-bottom:50px;
     font-size:18px;
-
 }
 
 .service-container{
@@ -249,7 +220,6 @@ ul{
     justify-content:center;
     flex-wrap:wrap;
     gap:30px;
-
 }
 
 .service-card{
@@ -263,35 +233,29 @@ ul{
     box-shadow:0px 5px 15px rgba(0,0,0,0.1);
 
     transition:0.3s;
-
 }
 
 .service-card:hover{
 
     transform:translateY(-8px);
-
 }
 
 .icon{
 
     font-size:45px;
-
     margin-bottom:20px;
-
 }
 
 .service-card h3{
 
     color:#B76E79;
     margin-bottom:15px;
-
 }
 
 .service-card p{
 
     color:#666;
     line-height:26px;
-
 }
 
 /* Featured Vendors */
