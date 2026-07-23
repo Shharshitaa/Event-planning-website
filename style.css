@@ -346,3 +346,474 @@ ul{
 .vendor-info button:hover{
     background:#a85b66;
 }
+
+/* HOW IT WORKS */
+
+.how-it-works{
+
+    padding:80px 70px;
+    text-align:center;
+
+}
+
+.how-it-works h2{
+
+    font-size:42px;
+    color:#B76E79;
+    margin-bottom:15px;
+
+}
+
+.how-text{
+
+    color:#666;
+    margin-bottom:50px;
+    font-size:18px;
+
+}
+
+.steps-container{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+
+}
+
+.step-card{
+
+    width:320px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.step-card h1{
+
+    color:#B76E79;
+    font-size:50px;
+    margin-bottom:15px;
+
+}
+
+.step-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.step-card p{
+
+    color:#666;
+    line-height:28px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    background:white;
+    padding:60px 70px 20px 70px;
+
+}
+
+.footer-container{
+
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:30px;
+
+}
+
+.footer-box{
+
+    width:300px;
+
+}
+
+.footer-box h2{
+
+    color:#B76E79;
+    margin-bottom:20px;
+
+}
+
+.footer-box h3{
+
+    color:#B76E79;
+    margin-bottom:20px;
+
+}
+
+.footer-box p{
+
+    margin-bottom:10px;
+    color:#555;
+
+}
+
+hr{
+
+    margin-top:40px;
+    margin-bottom:20px;
+
+}
+
+.copyright{
+
+    text-align:center;
+    color:#777;
+
+}
+
+/* AI Budget Planner */
+
+.budget-planner{
+
+    padding:80px 70px;
+    text-align:center;
+
+}
+
+.budget-planner h2{
+
+    font-size:42px;
+    color:#B76E79;
+    margin-bottom:15px;
+
+}
+
+.budget-text{
+
+    color:#666;
+    margin-bottom:40px;
+    font-size:18px;
+
+}
+
+.planner-box{
+
+    width:500px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.planner-box label{
+
+    display:block;
+    text-align:left;
+    margin-top:20px;
+    margin-bottom:10px;
+    font-weight:bold;
+
+}
+
+.planner-box select{
+
+    width:100%;
+    padding:12px;
+    border-radius:5px;
+    border:1px solid lightgray;
+
+}
+
+.planner-box button{
+
+    margin-top:30px;
+    padding:12px 25px;
+    background:#B76E79;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+.planner-box button:hover{
+
+    background:#a85b66;
+
+}
+
+#result{
+
+    margin-top:30px;
+    line-height:35px;
+    color:#444;
+
+}
+
+/* AI PLANNER PAGE */
+
+.planner-heading{
+
+    padding:80px 70px;
+    text-align:center;
+
+}
+
+.planner-heading h1{
+
+    font-size:55px;
+    color:#B76E79;
+    margin-bottom:20px;
+
+}
+
+.planner-heading p{
+
+    font-size:18px;
+    color:#666;
+    line-height:30px;
+
+}
+
+/* AI BUDGET PLANNER CARD */
+
+.planner-container{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding-bottom:80px;
+
+}
+
+
+.planner-card{
+
+    width:500px;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.planner-card h2{
+
+    color:#B76E79;
+    margin-bottom:30px;
+    text-align:center;
+
+}
+
+
+.planner-card label{
+
+    display:block;
+    margin-top:20px;
+    margin-bottom:10px;
+    font-weight:600;
+
+}
+
+
+.planner-card select{
+
+    width:100%;
+    padding:12px;
+    border-radius:5px;
+    border:1px solid lightgray;
+
+}
+
+
+.planner-card button{
+
+    margin-top:30px;
+    width:100%;
+    padding:15px;
+    background:#B76E79;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+
+.planner-card button:hover{
+
+    background:#a85b66;
+
+}
+
+
+#result{
+
+    margin-top:30px;
+    line-height:30px;
+    color:#444;
+
+}
+
+/* VENDOR PAGE */
+
+.vendor-heading{
+
+    padding:80px 70px;
+    text-align:center;
+
+}
+
+.vendor-heading h1{
+
+    font-size:55px;
+    color:#B76E79;
+    margin-bottom:20px;
+
+}
+
+.vendor-heading p{
+
+    font-size:18px;
+    color:#666;
+    line-height:30px;
+
+}
+
+
+/* VENDOR CATEGORIES */
+
+.vendor-categories{
+
+    padding:0 70px 80px 70px;
+
+}
+
+.category-card{
+
+    background:white;
+    padding:30px;
+    margin-bottom:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.category-card h3{
+
+    color:#B76E79;
+    font-size:28px;
+    margin-bottom:15px;
+
+}
+
+.category-card p{
+
+    color:#666;
+    line-height:28px;
+    margin-bottom:20px;
+
+}
+
+.category-card button{
+
+    padding:12px 25px;
+    background:#B76E79;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+.category-card button:hover{
+
+    background:#a85b66;
+
+}
+
+/* WEDDING VENUES PAGE */
+
+.wedding-heading{
+
+    padding: 80px 70px;
+    text-align: center;
+
+}
+
+.wedding-heading h1{
+
+    font-size: 55px;
+    color: #B76E79;
+    margin-bottom: 20px;
+
+}
+
+.wedding-heading p{
+
+    font-size: 18px;
+    color: #666;
+    line-height: 30px;
+
+}
+
+
+/* Adds some spacing below the vendor cards */
+
+.vendors{
+
+    padding-bottom: 80px;
+
+}
+
+/* CONTACT PAGE */
+
+.contact-section{
+
+    padding:80px 70px;
+    text-align:center;
+
+}
+
+.contact-section h1{
+
+    font-size:55px;
+    color:#B76E79;
+    margin-bottom:20px;
+
+}
+
+.contact-section p{
+
+    font-size:18px;
+    color:#666;
+    line-height:30px;
+
+}
+
+.contact-card{
+
+    margin-top:40px;
+    max-width:700px;
+    margin-left:auto;
+    margin-right:auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.contact-card h3{
+
+    color:#B76E79;
+    margin-top:20px;
+    margin-bottom:10px;
+
+}
