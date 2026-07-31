@@ -162,3 +162,174 @@ function generateBudget() {
 function comingSoon() {
     alert("This category will be available in future updates.");
 }
+
+// ================= REGISTER =================
+
+const registerForm = document.getElementById("registerForm");
+
+if (registerForm) {
+
+    registerForm.addEventListener("submit", async function (e) {
+
+        e.preventDefault();
+
+        const name = document.getElementById("name").value;
+        const email = document.getElementById("email").value;
+        const password = document.getElementById("password").value;
+
+        try {
+
+            const response = await fetch("http://localhost:6001/register", {
+
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    name,
+                    email,
+                    password
+                })
+
+            });
+
+            const data = await response.json();
+
+            alert(data.message);
+
+        } catch (error) {
+
+            console.log(error);
+            alert("Server Error!");
+
+        }
+
+    });
+
+}
+
+// ================= LOGIN =================
+
+const loginForm = document.getElementById("loginForm");
+
+if (loginForm) {
+
+    loginForm.addEventListener("submit", async function (e) {
+
+        e.preventDefault();
+
+        const email = document.getElementById("loginEmail").value;
+        const password = document.getElementById("loginPassword").value;
+
+        try {
+
+            const response = await fetch("http://localhost:6001/login", {
+
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    email,
+                    password
+                })
+
+            });
+
+            const data = await response.json();
+
+            alert(data.message);
+
+            if (data.message === "Login Successful") {
+
+                window.location.href = "index.html";
+
+            }
+
+        } catch (error) {
+
+            console.log(error);
+            alert("Server Error!");
+
+        }
+
+    });
+
+}
+
+// ================= BOOKING =================
+
+const bookingForm = document.getElementById("bookingForm");
+
+if (bookingForm) {
+
+    bookingForm.addEventListener("submit", async function (e) {
+
+        e.preventDefault();
+
+        // Get venue name from URL
+        const params = new URLSearchParams(window.location.search);
+        const venue_name = params.get("venue");
+
+        const customer_name = document.getElementById("customerName").value;
+        const customer_email = document.getElementById("customerEmail").value;
+
+        const response = await fetch("http://localhost:6001/bookVenue", {
+
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+                venue_name,
+                customer_name,
+                customer_email
+            })
+
+        });
+
+        const data = await response.json();
+
+        alert(data.message);
+
+        if (data.message === "Venue Booked Successfully!") {
+
+            window.location.href = "weddingvenues.html";
+
+        }
+
+    });
+
+}
+// ================= CHECK ROYAL PALACE BOOKING =================
+
+const royalBtn = document.getElementById("royalBtn");
+
+if (royalBtn) {
+
+    fetch("http://localhost:6001/checkVenue/Royal%20Palace")
+
+        .then(response => response.json())
+
+        .then(data => {
+
+            if (data.booked) {
+
+                royalBtn.innerHTML = "BOOKED";
+                royalBtn.disabled = true;
+                royalBtn.style.backgroundColor = "gray";
+                royalBtn.style.cursor = "not-allowed";
+
+            }
+
+        })
+
+        .catch(error => console.log(error));
+
+}
