@@ -180,7 +180,7 @@ app.get("/adminStats", (req, res) => {
 
 });
 
-const PORT = 6001;
+const PORT = process.env.PORT || 6001;
 
 app.listen(PORT, () => {
     console.log(`Eventora Backend is running on port ${PORT}`);
