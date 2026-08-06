@@ -22,8 +22,6 @@ function Home() {
 
           <li><Link to="/vendors">Vendors</Link></li>
 
-          <li><Link to="/dashboard">Dashboard</Link></li>
-
           <li><Link to="/contact">Contact</Link></li>
 
         </ul>
@@ -302,11 +300,21 @@ function Home() {
 
             <h3>Quick Links</h3>
 
-            <p>Home</p>
+            <p>
+              <Link to="/">Home</Link>
+            </p>
 
-            <p>Services</p>
+            <p>
+              <Link to="/vendors">Vendors</Link>
+            </p>
 
-            <p>Vendors</p>
+            <p>
+              <Link to="/aiplanner">AI Budget Planner</Link>
+            </p>
+
+            <p>
+              <Link to="/contact">Contact</Link>
+            </p>
 
           </div>
 

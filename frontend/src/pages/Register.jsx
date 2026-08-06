@@ -6,6 +6,7 @@ function Register() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [role, setRole] = useState("customer");
 
   const handleRegister = async (e) => {
 
@@ -24,7 +25,8 @@ function Register() {
         body: JSON.stringify({
           name,
           email,
-          password
+          password,
+          role
         })
 
       });
@@ -102,6 +104,15 @@ function Register() {
               onChange={(e) => setPassword(e.target.value)}
               required
             />
+            <select
+              value={role}
+              onChange={(e) => setRole(e.target.value)}
+              required
+            >
+              <option value="customer">Customer</option>
+              <option value="vendor">Vendor</option>
+              <option value="admin">Admin</option>
+            </select>
 
             <button type="submit">
               Register

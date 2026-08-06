@@ -578,28 +578,35 @@ hr{
 
 }
 
-/* AI BUDGET PLANNER CARD */
+/* AI BUDGET PLANNER */
 
 .planner-container{
 
     display:flex;
     justify-content:center;
-    align-items:center;
-    padding-bottom:80px;
+    align-items:flex-start;
+    gap:35px;
+    flex-wrap:wrap;
+    padding:60px 40px 80px;
+    max-width:1400px;
+    margin:0 auto;
 
 }
-
 
 .planner-card{
 
-    width:500px;
+    width:380px;
+    min-height:470px;
     background:white;
     padding:40px;
-    border-radius:15px;
-    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
 
 }
-
 
 .planner-card h2{
 
@@ -608,7 +615,6 @@ hr{
     text-align:center;
 
 }
-
 
 .planner-card label{
 
@@ -619,16 +625,14 @@ hr{
 
 }
 
-
 .planner-card select{
 
     width:100%;
     padding:12px;
-    border-radius:5px;
+    border-radius:8px;
     border:1px solid lightgray;
 
 }
-
 
 .planner-card button{
 
@@ -638,19 +642,17 @@ hr{
     background:#B76E79;
     color:white;
     border:none;
-    border-radius:6px;
+    border-radius:8px;
     cursor:pointer;
     font-size:16px;
 
 }
-
 
 .planner-card button:hover{
 
     background:#a85b66;
 
 }
-
 
 #result{
 
@@ -865,4 +867,12 @@ hr{
 
 .login-box p{
     margin-top:15px;
+}
+.footer-box a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.footer-box a:hover{
+    color:#B76E79;
 }

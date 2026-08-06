@@ -35,7 +35,19 @@ function Login() {
 
       if (data.message === "Login Successful") {
 
-        navigate("/");
+        if (data.role === "admin") {
+
+          navigate("/dashboard");
+
+        } else if (data.role === "vendor") {
+
+          navigate("/vendor-dashboard");
+
+        } else {
+
+          navigate("/");
+
+        }
 
       }
 
@@ -112,5 +124,6 @@ function Login() {
     </>
   );
 }
+
 
 export default Login;

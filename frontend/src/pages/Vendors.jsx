@@ -74,7 +74,9 @@ function Vendors() {
             Capture your precious moments with professional photographers.
           </p>
 
-          <button>Explore Vendors</button>
+          <Link to="/photography">
+            <button>Explore</button>
+          </Link>
 
         </div>
 
@@ -89,7 +91,9 @@ function Vendors() {
             Transform your venue with beautiful and creative decorations.
           </p>
 
-          <button>Explore Vendors</button>
+          <Link to="/decoration">
+            <button>Explore</button>
+          </Link>
 
         </div>
 
@@ -104,7 +108,9 @@ function Vendors() {
             Enjoy delicious cuisines and customized menus for your event.
           </p>
 
-          <button>Explore Vendors</button>
+          <Link to="/catering">
+            <button>Explore</button>
+          </Link>
 
         </div>
 
@@ -119,7 +125,9 @@ function Vendors() {
             Get your perfect bridal or party look from professional makeup artists.
           </p>
 
-          <button>Explore Vendors</button>
+          <Link to="/makeup">
+            <button>Explore</button>
+          </Link>
 
         </div>
 
@@ -134,7 +142,9 @@ function Vendors() {
             Make your event lively and entertaining with music and DJ performances.
           </p>
 
-          <button>Explore Vendors</button>
+          <Link to="/dj">
+            <button>Explore</button>
+          </Link>
 
         </div>
 
@@ -162,9 +172,21 @@ function Vendors() {
 
             <h3>Quick Links</h3>
 
-            <p>Home</p>
-            <p>Services</p>
-            <p>Vendors</p>
+            <p>
+              <Link to="/">Home</Link>
+            </p>
+
+            <p>
+              <Link to="/vendors">Vendors</Link>
+            </p>
+
+            <p>
+              <Link to="/aiplanner">AI Budget Planner</Link>
+            </p>
+
+            <p>
+              <Link to="/contact">Contact</Link>
+            </p>
 
           </div>
 
