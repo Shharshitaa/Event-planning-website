@@ -14,7 +14,7 @@ function Login() {
 
     try {
 
-      const response = await fetch("http://localhost:6001/login", {
+      const response = await fetch("https://eventora-backend-ux5s.onrender.com/login", {
 
         method: "POST",
 

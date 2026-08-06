@@ -15,7 +15,7 @@ function Booking() {
 
     try {
 
-      const response = await fetch("http://localhost:6001/bookVenue", {
+      const response = await fetch("https://eventora-backend-ux5s.onrender.com/bookVenue", {
 
         method: "POST",
 

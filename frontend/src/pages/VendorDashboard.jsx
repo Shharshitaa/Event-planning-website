@@ -6,7 +6,7 @@ function VendorDashboard() {
 
     useEffect(() => {
 
-        fetch("http://localhost:6001/vendorBookings")
+        fetch("https://eventora-backend-ux5s.onrender.com/vendorBookings")
             .then((res) => res.json())
             .then((data) => setBookings(data))
             .catch((err) => console.log(err));

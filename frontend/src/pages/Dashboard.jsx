@@ -10,7 +10,7 @@ function Dashboard() {
 
   useEffect(() => {
 
-    fetch("http://localhost:6001/adminStats")
+    fetch("https://eventora-backend-ux5s.onrender.com/adminStats")
       .then((res) => res.json())
       .then((data) => setStats(data))
       .catch((err) => console.log(err));
